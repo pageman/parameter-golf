@@ -1,8 +1,8 @@
 {
   "author": "pageman",
   "github_id": "pageman",
-  "name": "Runpod Scaffold: Legit Parameter Golf Entry",
-  "blurb": "Scaffold for a real 8xH100 submission. Replace all placeholder metadata with measured values from a reproducible Runpod run before submitting.",
+  "name": "Candidate: 11L EMA + GPTQ-lite+ + warmdown3500 + QAT@0.15 rerun",
+  "blurb": "Fresh rerun candidate built from the public March 22 record snapshot: 11L 512d, XSA4, Partial RoPE 16/64, VE128, SmearGate, BigramHash, EMA, tight SWA, plus GPTQ-lite+ with a denser configurable int6 clip-percentile search grid, under the 16MB cap.",
   "date": null,
   "val_loss": null,
   "val_bpb": null,

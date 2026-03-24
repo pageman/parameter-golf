@@ -1,1 +1,3 @@
-PLACEHOLDER: overwrite this file with the exact stdout/stderr from a real remote training run.
+PLACEHOLDER: overwrite this file with the exact stdout/stderr from your real remote 8xH100 run.
+Suggested seeds: 1337, 42, 2024.
+This folder now uses the public March 22 top-record trainer snapshot; do not keep this placeholder when submitting.
