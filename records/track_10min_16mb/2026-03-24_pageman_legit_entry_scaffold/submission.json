@@ -1,0 +1,11 @@
+{
+  "author": "pageman",
+  "github_id": "pageman",
+  "name": "Runpod Scaffold: Legit Parameter Golf Entry",
+  "blurb": "Scaffold for a real 8xH100 submission. Replace all placeholder metadata with measured values from a reproducible Runpod run before submitting.",
+  "date": null,
+  "val_loss": null,
+  "val_bpb": null,
+  "bytes_total": null,
+  "bytes_code": null
+}
